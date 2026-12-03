@@ -1,0 +1,181 @@
+/*
+ * Sakura for MarkEdit - Light / Dark
+ * Requires MarkEdit v1.38.0+.
+ *
+ * Palette observed in Xcode 27.2 (27B52), Appearance > Sakura.
+ * Unofficial adaptation, not affiliated with Apple.
+ * Uses solid backgrounds instead of Xcode's gradients.
+ * Markdown and popup/search styling are MarkEdit-specific adaptations.
+ * General symbols use project colors; standard/constant names use other-member colors.
+ * Preserves MarkEdit's font family, size, spacing and Markdown formatting.
+ */
+
+@media (prefers-color-scheme: light) {
+  .cm-editor {
+    --sakura-background: #ffeffd;
+    --sakura-text: #312428;
+    --sakura-comment: #7b6773;
+    --sakura-keyword: #bf236b;
+    --sakura-string: #007e86;
+    --sakura-number: #0075b4;
+    --sakura-link: #0047bc;
+    --sakura-preprocessor: #aa511a;
+    --sakura-type-definition: #ad28a7;
+    --sakura-member-definition: #8b008d;
+    --sakura-type: #9e2ec3;
+    --sakura-member: #8200a1;
+    --sakura-other-member: #9b005d;
+    --sakura-selection: #b3d7ff;
+    --sakura-caret: #007aff;
+    --sakura-active-line: #f5e6f0;
+    --sakura-invisibles: #b7a2ae;
+    --sakura-inserted: #008548;
+    --sakura-deleted: #c72422;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .cm-editor {
+    --sakura-background: #38123f;
+    --sakura-text: #f9f1f3;
+    --sakura-comment: #d5a2c1;
+    --sakura-keyword: #ff82b3;
+    --sakura-string: #eba800;
+    --sakura-number: #68bffd;
+    --sakura-link: #5b97e6;
+    --sakura-preprocessor: #ff914e;
+    --sakura-type-definition: #ff6dff;
+    --sakura-member-definition: #de4fdd;
+    --sakura-type: #df91fe;
+    --sakura-member: #c863e7;
+    --sakura-other-member: #f24aa3;
+    --sakura-selection: #3f638b;
+    --sakura-caret: #007aff;
+    --sakura-active-line: #492240;
+    --sakura-invisibles: #936c85;
+    --sakura-inserted: #00de75;
+    --sakura-deleted: #ff8c7f;
+  }
+}
+
+.cm-editor {
+  --markedit-editor-color: var(--sakura-text);
+  --markedit-editor-background-color: var(--sakura-background);
+  --markedit-caret-color: var(--sakura-caret);
+  --markedit-selection-background-color: var(--sakura-selection);
+  --markedit-selection-match-color: var(--sakura-text);
+  --markedit-selection-match-background-color: var(--sakura-selection);
+  --markedit-search-match-color: var(--sakura-text);
+  --markedit-search-match-background-color: var(--sakura-active-line);
+  --markedit-search-match-outline: 1px solid var(--sakura-keyword);
+  --markedit-search-match-selected-color: var(--sakura-text);
+  --markedit-search-match-selected-background-color: var(--sakura-selection);
+  --markedit-search-match-selected-box-shadow: none;
+  --markedit-bracket-match-color: var(--sakura-text);
+  --markedit-bracket-match-background-color: var(--sakura-active-line);
+  --markedit-bracket-match-outline: 1px solid var(--sakura-keyword);
+  --markedit-bracket-match-box-shadow: none;
+  --markedit-gutter-color: var(--sakura-comment);
+  --markedit-gutter-background-color: var(--sakura-background);
+  --markedit-gutter-active-color: var(--sakura-text);
+  --markedit-gutter-active-background-color: var(--sakura-active-line);
+  --markedit-fold-color: var(--sakura-comment);
+  --markedit-fold-placeholder-background-color: transparent;
+  --markedit-invisibles-color: var(--sakura-invisibles);
+  --markedit-invisibles-selected-color: var(--sakura-text);
+  --markedit-line-active-background-color: var(--sakura-active-line);
+  --markedit-line-active-box-shadow: none;
+  --markedit-completion-background: var(--sakura-background);
+  --markedit-completion-border-color: var(--sakura-invisibles);
+  --markedit-completion-selected-color: var(--sakura-text);
+  --markedit-completion-selected-background: var(--sakura-active-line);
+  --markedit-completion-match-color: var(--sakura-keyword);
+  --markedit-completion-match-text-shadow: none;
+  --markedit-preview-button-color: var(--sakura-comment);
+  --markedit-preview-button-hover-background-color: var(--sakura-active-line);
+
+  --markedit-markdown-heading-color: var(--sakura-keyword);
+  --markedit-markdown-heading-text-shadow: none;
+  --markedit-markdown-quote-color: var(--sakura-comment);
+  --markedit-markdown-quote-text-shadow: none;
+  --markedit-markdown-bold-color: var(--sakura-text);
+  --markedit-markdown-bold-text-shadow: none;
+  --markedit-markdown-italic-color: var(--sakura-text);
+  --markedit-markdown-italic-text-shadow: none;
+  --markedit-markdown-link-color: var(--sakura-link);
+  --markedit-markdown-link-text-shadow: none;
+  --markedit-markdown-link-destination-color: var(--sakura-link);
+  --markedit-markdown-inline-code-color: var(--sakura-string);
+  --markedit-markdown-inline-code-text-shadow: none;
+  --markedit-markdown-inline-code-background-color: var(--sakura-active-line);
+  --markedit-markdown-divider-color: var(--sakura-invisibles);
+  --markedit-markdown-divider-text-shadow: none;
+  --markedit-markdown-code-info-color: var(--sakura-comment);
+  --markedit-markdown-code-info-text-shadow: none;
+  --markedit-markdown-marker-color: var(--sakura-comment);
+  --markedit-markdown-marker-text-shadow: none;
+  --markedit-markdown-task-marker-color: var(--sakura-keyword);
+  --markedit-markdown-code-block-background-color: transparent;
+  --markedit-markdown-frontmatter-background-color: transparent;
+  --markedit-markdown-table-background-color: transparent;
+
+  --markedit-syntax-name-color: var(--sakura-member);
+  --markedit-syntax-name-text-shadow: none;
+  --markedit-syntax-name-definition-color: var(--sakura-member-definition);
+  --markedit-syntax-literal-color: var(--sakura-number);
+  --markedit-syntax-literal-text-shadow: none;
+  --markedit-syntax-meta-color: var(--sakura-preprocessor);
+  --markedit-syntax-meta-text-shadow: none;
+  --markedit-syntax-meta-font-style: normal;
+  --markedit-syntax-processing-instruction-color: var(--sakura-preprocessor);
+  --markedit-syntax-comment-color: var(--sakura-comment);
+  --markedit-syntax-comment-text-shadow: none;
+  --markedit-syntax-keyword-color: var(--sakura-keyword);
+  --markedit-syntax-keyword-text-shadow: none;
+  --markedit-syntax-self-color: var(--sakura-keyword);
+  --markedit-syntax-null-color: var(--sakura-keyword);
+  --markedit-syntax-unit-color: var(--sakura-number);
+  --markedit-syntax-operator-color: var(--sakura-text);
+  --markedit-syntax-operator-text-shadow: none;
+  --markedit-syntax-keyword-operator-color: var(--sakura-keyword);
+  --markedit-syntax-punctuation-color: var(--sakura-text);
+  --markedit-syntax-punctuation-text-shadow: none;
+  --markedit-syntax-string-color: var(--sakura-string);
+  --markedit-syntax-string-text-shadow: none;
+  --markedit-syntax-string-special-color: var(--sakura-string);
+  --markedit-syntax-character-color: var(--sakura-number);
+  --markedit-syntax-regular-expression-color: var(--sakura-string);
+  --markedit-syntax-escape-color: var(--sakura-string);
+  --markedit-syntax-url-color: var(--sakura-link);
+  --markedit-syntax-atom-color: var(--sakura-keyword);
+  --markedit-syntax-boolean-color: var(--sakura-keyword);
+  --markedit-syntax-number-color: var(--sakura-number);
+  --markedit-syntax-variable-color: var(--sakura-member);
+  --markedit-syntax-variable-definition-color: var(--sakura-member-definition);
+  --markedit-syntax-property-color: var(--sakura-member);
+  --markedit-syntax-property-definition-color: var(--sakura-member-definition);
+  --markedit-syntax-type-color: var(--sakura-type);
+  --markedit-syntax-type-definition-color: var(--sakura-type-definition);
+  --markedit-syntax-class-color: var(--sakura-type);
+  --markedit-syntax-namespace-color: var(--sakura-type);
+  --markedit-syntax-attribute-color: var(--sakura-keyword);
+  --markedit-syntax-annotation-color: var(--sakura-keyword);
+  --markedit-syntax-tag-color: var(--sakura-type);
+  --markedit-syntax-label-color: var(--sakura-member);
+  --markedit-syntax-constant-color: var(--sakura-other-member);
+  --markedit-syntax-function-color: var(--sakura-member);
+  --markedit-syntax-function-property-color: var(--sakura-member);
+  --markedit-syntax-macro-color: var(--sakura-preprocessor);
+  --markedit-syntax-variable-special-color: var(--sakura-member);
+  --markedit-syntax-inserted-color: var(--sakura-inserted);
+  --markedit-syntax-inserted-background-color: transparent;
+  --markedit-syntax-inserted-text-shadow: none;
+  --markedit-syntax-deleted-color: var(--sakura-deleted);
+  --markedit-syntax-deleted-background-color: transparent;
+  --markedit-syntax-deleted-text-shadow: none;
+  --markedit-syntax-changed-color: var(--sakura-preprocessor);
+  --markedit-syntax-changed-text-shadow: none;
+  --markedit-syntax-invalid-color: var(--sakura-deleted);
+  --markedit-syntax-invalid-border-bottom: 1px dotted var(--sakura-deleted);
+  --markedit-syntax-invalid-text-shadow: none;
+}
