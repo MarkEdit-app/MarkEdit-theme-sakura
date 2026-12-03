@@ -6,9 +6,9 @@ Requires **MarkEdit v1.38.0+**. Follows the editor window's light/dark appearanc
 
 ## Installation
 
-Download the [stylesheet](https://github.com/MarkEdit-app/MarkEdit-theme-sakura/releases/latest/download/markedit-theme-sakura.css), place it in MarkEdit's `Documents/styles` folder, and restart the app.
+Install this theme from the [MarkEdit Extension Registry](https://markedit-app.github.io/extensions/#markedit-theme-sakura).
 
-For installation details and customization, see the [Theming guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming).
+For customization, see the [Theming guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming).
 
 ## Credits
 
