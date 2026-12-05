@@ -28,6 +28,7 @@
     --sakura-selection: #b3d7ff;
     --sakura-caret: #007aff;
     --sakura-active-line: #f5e6f0;
+    --sakura-inline-code-background: rgba(188, 179, 166, 0.2);
     --sakura-invisibles: #b7a2ae;
     --sakura-inserted: #008548;
     --sakura-deleted: #c72422;
@@ -52,6 +53,7 @@
     --sakura-selection: #3f638b;
     --sakura-caret: #007aff;
     --sakura-active-line: #492240;
+    --sakura-inline-code-background: rgba(169, 125, 70, 0.2);
     --sakura-invisibles: #936c85;
     --sakura-inserted: #00de75;
     --sakura-deleted: #ff8c7f;
@@ -107,7 +109,7 @@
   --markedit-markdown-link-destination-color: var(--sakura-link);
   --markedit-markdown-inline-code-color: var(--sakura-string);
   --markedit-markdown-inline-code-text-shadow: none;
-  --markedit-markdown-inline-code-background-color: var(--sakura-active-line);
+  --markedit-markdown-inline-code-background-color: var(--sakura-inline-code-background);
   --markedit-markdown-divider-color: var(--sakura-invisibles);
   --markedit-markdown-divider-text-shadow: none;
   --markedit-markdown-code-info-color: var(--sakura-comment);
