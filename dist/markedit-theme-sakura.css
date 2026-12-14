@@ -80,7 +80,6 @@
   --markedit-gutter-color: var(--sakura-comment);
   --markedit-gutter-background-color: var(--sakura-background);
   --markedit-gutter-active-color: var(--sakura-text);
-  --markedit-gutter-active-background-color: var(--sakura-active-line);
   --markedit-fold-color: var(--sakura-comment);
   --markedit-fold-placeholder-background-color: transparent;
   --markedit-invisibles-color: var(--sakura-invisibles);
