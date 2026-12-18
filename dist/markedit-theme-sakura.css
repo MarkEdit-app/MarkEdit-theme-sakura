@@ -26,6 +26,7 @@
     --sakura-member: #8200a1;
     --sakura-other-member: #9b005d;
     --sakura-selection: #b3d7ff;
+    --sakura-selection-match: rgba(255, 176, 0, 0.3);
     --sakura-caret: #007aff;
     --sakura-active-line: #f5e6f0;
     --sakura-inline-code-background: rgba(188, 179, 166, 0.2);
@@ -51,6 +52,7 @@
     --sakura-member: #c863e7;
     --sakura-other-member: #f24aa3;
     --sakura-selection: #3f638b;
+    --sakura-selection-match: rgba(255, 191, 71, 0.3);
     --sakura-caret: #007aff;
     --sakura-active-line: #492240;
     --sakura-inline-code-background: rgba(169, 125, 70, 0.2);
@@ -66,7 +68,7 @@
   --markedit-caret-color: var(--sakura-caret);
   --markedit-selection-background-color: var(--sakura-selection);
   --markedit-selection-match-color: var(--sakura-text);
-  --markedit-selection-match-background-color: var(--sakura-selection);
+  --markedit-selection-match-background-color: var(--sakura-selection-match);
   --markedit-search-match-color: var(--sakura-text);
   --markedit-search-match-background-color: var(--sakura-active-line);
   --markedit-search-match-outline: 1px solid var(--sakura-keyword);
